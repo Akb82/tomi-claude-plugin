@@ -30,13 +30,11 @@ redeem_referral on commerce-enabled clients; this skill does not use them.
 Pricing tools/fields depend on the client surface. Do not infer production
 deployment capabilities from these source registrations.
 
-## What the callee hears (checked against ai-call-mcp ce3a117, 2026-12-12)
+## What the callee hears (checked against ai-call-mcp 8796ca2, 2026-12-12)
 
 - AI disclosure: first sentence of every call, all languages and routes.
-- Spoken recording notice: only destinations US, DE, FR, TR, AE (the
-  service's all-party-consent set; no override in the production config).
-- All other callable destinations: recorded and transcribed, no spoken
-  recording notice.
+- Spoken recording notice: every call, every callable destination (the
+  production config lists all callable countries since 2026-12-12).
 - `listen_url` lets the account holder hear the call live; the callee is not
   told about live listening separately.
 - Audio retention about 30 days; transcripts while the account is active.

@@ -35,14 +35,9 @@ configuration checked on 2026-12-12; https://tomi.tel/privacy is authoritative.
 - **AI disclosure — every call.** In its first sentence the agent says it is
   an AI assistant (in English: "Hi, I'm Tomi, an AI assistant."), in the call
   language. This cannot be turned off by the user or by the task text.
-- **Recording notice — only some destinations.** On calls to the United
-  States, Germany, France, Turkey and the United Arab Emirates the agent also
-  says "This call is recorded." at the start, in the call language.
-- **Other destinations: no spoken recording notice.** Calls to every other
-  destination are still recorded and transcribed, but the agent does not say
-  so; there the person hears only the AI disclosure. Before approving a call
-  you are asked to confirm that recording it is lawful where the person is;
-  that responsibility is yours. If you are unsure, do not place the call.
+- **Recording notice — every call.** Right after the AI disclosure the agent
+  says "This call is recorded." in the call language, on calls to every
+  destination.
 - **Who can hear and read the call.** The Tomi account that placed the call
   gets the transcript, a link to the audio recording and, while the call is in
   progress, a link to listen live; anyone given those links can open them.
@@ -78,10 +73,10 @@ remote MCP URL is the same one used by the existing connector.
 
 ## Status and support
 
-Version 0.1.1 states in the listing what the person being called is told
-(AI disclosure on every call; spoken recording notice only for the listed
-destinations) and who can access the recording. Version 0.1.0 was the initial
-package. The manifest has passed local Claude Code validation. Upload, OAuth compatibility, and call behavior on
+Version 0.1.2 follows the service change of 2026-12-12: the spoken recording
+notice is now given on every call, to every destination. Version 0.1.1 first
+stated in the listing what the person being called is told. Version 0.1.0 was
+the initial package. The manifest has passed local Claude Code validation. Upload, OAuth compatibility, and call behavior on
 each Claude surface still need end-to-end verification; manifest validation
 does not establish them. Calls require approval even during testing.
 
