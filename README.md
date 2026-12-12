@@ -94,4 +94,4 @@ does not establish them. Calls require approval even during testing.
 MIT applies only to the plugin files in this repository. The remote Tomi
 service, backend software, user data, and service terms are not licensed
 under MIT by this package. Using the connector requires a Tomi account and
-is governed by the service terms at https://tomi.tel/terms.
+is governed by the service terms: <https://tomi.tel/terms>
