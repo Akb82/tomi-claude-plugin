@@ -1,7 +1,7 @@
 {
   "name": "tomi",
-  "version": "0.1.0",
-  "description": "Make a phone call with Tomi: prepare the task, confirm the exact call, follow progress, and receive the outcome in your language.",
+  "version": "0.1.1",
+  "description": "Make a phone call with Tomi, an AI phone agent: prepare the task, approve the exact call, follow progress, and get the outcome in your language. The person called is told at the start of every call that the caller is an AI assistant. Calls are recorded and transcribed for your report; a spoken \"this call is recorded\" notice is given on calls to the US, Germany, France, Turkey and the UAE, and calls to other destinations are recorded without a spoken recording notice.",
   "author": {
     "name": "Tomi",
     "url": "https://tomi.tel"

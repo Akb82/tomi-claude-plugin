@@ -1,6 +1,6 @@
 ---
 name: make-call
-description: Guides a phone errand with Tomi when the user asks to call a business or person, book a table, confirm hotel check-in, ask opening hours, or follow up on a booking in another language. Requires human approval for every specific call.
+description: Guides a phone errand with Tomi when the user asks to call a business or person, book a table, confirm hotel check-in, ask opening hours, or follow up on a booking in another language. Requires human approval for every specific call. The person called always hears that the caller is an AI assistant; the call is recorded and transcribed, with a spoken recording notice only on calls to the US, Germany, France, Turkey and the UAE.
 ---
 
 # Complete one phone errand with Tomi
@@ -38,11 +38,32 @@ user to the plugin's Connectors tab and OAuth sign-in, then resume preparation.
 
 Before `place_call`, show the exact recipient and E.164 number, task and
 commitment limits, call language, now or the agreed scheduled instant with
-time zone, estimate and hard cap when supported. Explain that the caller is
-an AI and the call is recorded/transcribed. Ask for explicit approval of
-this concrete call and confirmation that recording is permitted at the
-destination. Wait for the user's answer; preparation or a general wish to
-call is not permission to dial a newly selected number.
+time zone, estimate and hard cap when supported. Ask for explicit approval of
+this concrete call. Wait for the user's answer; preparation or a general wish
+to call is not permission to dial a newly selected number.
+
+In the same message, tell the user plainly what the person called will and
+will not be told, without softening it:
+
+- The agent says it is an AI assistant in its first sentence on every call.
+- The call is recorded and transcribed. The user receives the transcript, an
+  audio link and, when returned, a live-listening link; Tomi staff may review
+  them; audio is kept about 30 days.
+- A spoken "this call is recorded" notice is given only when the destination
+  is the United States, Germany, France, Turkey or the United Arab Emirates
+  (service configuration checked 2026-12-12). For any other destination say
+  explicitly: "the person will not be told that the call is recorded."
+- For a destination without the notice, ask the user to confirm that
+  recording is lawful where the person is, and that they accept that
+  responsibility. Without that confirmation do not place the call. Never tell
+  the user that the person will be informed of the recording when the
+  destination is outside the list.
+
+If the person called refuses to talk, refuses to talk to an AI, or asks the
+agent to stop, the agent ends the call. Report that as the outcome. Do not
+propose calling the same person again to get around a refusal or a "do not
+call" request; the agent cannot turn recording off mid-call. Deletion
+requests go to support@tomi.tel; details: <https://tomi.tel/privacy>
 
 Set `user_confirmed: true` only after this explicit approval. Respect the
 server's own elicitation too; never manufacture a response or bypass a refusal.
