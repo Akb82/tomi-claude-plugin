@@ -1,6 +1,6 @@
 ---
 name: make-call
-description: Guides a phone errand with Tomi when the user asks to call a business or person, book a table, confirm hotel check-in, ask opening hours, or follow up on a booking in another language. Requires human approval for every specific call. The person called always hears that the caller is an AI assistant; the call is recorded and transcribed, with a spoken recording notice only on calls to the US, Germany, France, Turkey and the UAE.
+description: Guides a phone errand with Tomi when the user asks to call a business or person, book a table, confirm hotel check-in, ask opening hours, or follow up on a booking in another language. Requires human approval for every specific call. The person called always hears that the caller is an AI assistant; the call is recorded and transcribed, and the person is told so at the start of every call.
 ---
 
 # Complete one phone errand with Tomi
