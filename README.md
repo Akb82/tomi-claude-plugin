@@ -1,5 +1,7 @@
 # Tomi — phone calls from Claude
 
+[![mcptry](https://mcptry.com/badge/tel.tomi/tomi)](https://mcptry.com/servers/tel.tomi/tomi)
+
 Tomi gives Claude access to an AI phone agent for errands such as checking
 opening hours, confirming a hotel arrival, or arranging a reservation in the
 recipient's language. The plugin combines Tomi's existing remote connector
