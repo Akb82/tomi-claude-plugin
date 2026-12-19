@@ -2,7 +2,7 @@
 
 Read the live tools' schemas before using them. This reference was checked
 against ai-call-mcp source commit 2590dbbd1f7dfe18b26cfbbe3ce93ee57805b379
-on 2026-10-04, not against an authenticated production `tools/list`.
+on 2026-10-04, not against the live production tool list.
 
 | Tool | Inputs and role |
 | --- | --- |
@@ -14,8 +14,8 @@ on 2026-10-04, not against an authenticated production `tools/list`.
 | `list_calls` | Optional limit (1–50, default 10). Recover IDs for this account, then verify a match before following or canceling it. |
 | `cancel_call` | call_id. Idempotent cancellation request; verify termination. |
 | `send_instruction` | call_id, instruction (1–500 chars). Mid-call, only when provider supports it. |
-| `send_dtmf` | call_id, keys (1–32 chars from 0–9, *, #, w). Mid-call, only when supported; w inserts a pause. |
-| `get_whatsapp_link` | phone, optional message (or text alias). Returns draft URL and availability=not_checked. Sends nothing. |
+| `send_dtmf` | call_id, keys (1–32 characters: digits, star, pound, or w). Mid-call, only when supported; w inserts a pause. |
+| `get_whatsapp_link` | phone, optional message (or text alias). Returns a draft URL and states that availability was not checked. Sends nothing. |
 
 `phone_source`: user_message, user_screenshot, user_link, find_target,
 earlier_call, user_contact. Use the actual provenance, not whichever passes.
@@ -25,7 +25,7 @@ Source language allowlist: en, ru, kk, tr, es, pt, de, fr, it, ja, ar, id.
 The connected deployment and effective_language response remain authoritative.
 Never hardcode callable countries or free-credit amounts from old submission docs.
 
-`src/server.ts` also registers buy_credits, get_referral_link and
+The server also registers buy_credits, get_referral_link and
 redeem_referral on commerce-enabled clients; this skill does not use them.
 Pricing tools/fields depend on the client surface. Do not infer production
 deployment capabilities from these source registrations.
@@ -38,4 +38,4 @@ deployment capabilities from these source registrations.
 - `listen_url` lets the account holder hear the call live; the callee is not
   told about live listening separately.
 - Audio retention about 30 days; transcripts while the account is active.
-  The published policy at https://tomi.tel/privacy overrides this snapshot.
+  The published [privacy policy](https://tomi.tel/privacy) overrides this snapshot.

@@ -1,6 +1,6 @@
 # Tomi — phone calls from Claude
 
-[![mcptry](https://mcptry.com/badge/tel.tomi/tomi)](https://mcptry.com/servers/tel.tomi/tomi)
+Listed on [mcptry](https://mcptry.com/servers/tel.tomi/tomi).
 
 Tomi gives Claude access to an AI phone agent for errands such as checking
 opening hours, confirming a hotel arrival, or arranging a reservation in the
@@ -10,10 +10,9 @@ and the final report. Calls are real and can cost credits.
 
 ## Connect and use
 
-Upload the plugin zip through **Customize → Plugins → Add → Upload plugin**
-in Claude. Open its **Connectors** tab, connect Tomi, and complete the server's
-OAuth sign-in. No API key or local server is required. On Team/Enterprise,
-an Owner may need to add the connector before members connect their accounts.
+After adding the plugin in Claude, open its **Connectors** tab, connect Tomi,
+and sign in to your Tomi account. On Team and Enterprise plans, an Owner may
+need to add the connector before members connect their accounts.
 
 Ask: “Help me call my hotel to confirm late check-in” or select
 `/tomi:make-call` where the slash menu supports it. Give the recipient or
@@ -32,7 +31,8 @@ succeeded.
 
 Tomi calls another person and records the conversation, so this is what that
 person hears and what happens to the recording. It describes the service
-configuration checked on 2026-12-12; https://tomi.tel/privacy is authoritative.
+configuration checked on 2026-12-12; the
+[privacy policy](https://tomi.tel/privacy) is authoritative.
 
 - **AI disclosure — every call.** In its first sentence the agent says it is
   an AI assistant (in English: "Hi, I'm Tomi, an AI assistant."), in the call
@@ -45,8 +45,9 @@ configuration checked on 2026-12-12; https://tomi.tel/privacy is authoritative.
   progress, a link to listen live; anyone given those links can open them.
   The person called is not told separately about live listening. Tomi staff
   may review recordings and transcripts for quality, failed calls, support
-  requests and abuse. The calling platform (Vapi, on Twilio) and Tomi's
-  storage providers process them. Call data is not sold or used for
+  requests and abuse. The providers that run the call (Twilio, and either Vapi
+  or OpenAI depending on the country) and Tomi's storage providers process
+  them. Call data is not sold or used for
   advertising.
 - **How long it is kept.** Audio is deleted after about 30 days. Transcripts
   are kept while the account is active.
@@ -59,36 +60,23 @@ configuration checked on 2026-12-12; https://tomi.tel/privacy is authoritative.
 - **Deletion.** Write to support@tomi.tel to request a copy or deletion of
   call data.
 
-## Local review in Claude Code
-
-From this repository root:
-
-```sh
-claude plugin validate .
-claude --plugin-dir .
-```
-
-In the session, inspect `/mcp`, authenticate Tomi, and invoke
-`/tomi:make-call`. Do not approve a real call during a preparation-only test.
-This package has no agents, hooks, executables, or bundled backend. Its
-remote MCP URL is the same one used by the existing connector.
-
 ## Status and support
 
-Version 0.1.2 follows the service change of 2026-12-12: the spoken recording
-notice is now given on every call, to every destination. Version 0.1.1 first
-stated in the listing what the person being called is told. Version 0.1.0 was
-the initial package. The manifest has passed local Claude Code validation. Upload, OAuth compatibility, and call behavior on
-each Claude surface still need end-to-end verification; manifest validation
-does not establish them. Calls require approval even during testing.
+Version 0.1.3 simplifies the wording of these files; what the plugin does and
+what the person called is told are unchanged. It also names OpenAI among the
+providers that run calls. Version 0.1.2 follows the service change of
+2026-12-12: the spoken recording notice is now given on every call, to every
+destination. Version 0.1.1 first stated in the listing what the person being
+called is told. Version 0.1.0 was the initial package. Calls require approval
+even during testing.
 
-- Documentation: https://tomi.tel
-- Support: https://tomi.tel/support — support@tomi.tel
-- Privacy and data handling: https://tomi.tel/privacy
+- Documentation: [tomi.tel](https://tomi.tel)
+- Support: [support page](https://tomi.tel/support) or support@tomi.tel
+- Privacy and data handling: [privacy policy](https://tomi.tel/privacy)
 
 ## License
 
 MIT applies only to the plugin files in this repository. The remote Tomi
 service, backend software, user data, and service terms are not licensed
 under MIT by this package. Using the connector requires a Tomi account and
-is governed by the service terms: <https://tomi.tel/terms>
+is governed by the [service terms](https://tomi.tel/terms).
