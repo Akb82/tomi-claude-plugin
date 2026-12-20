@@ -6,15 +6,15 @@ on 2026-10-04, not against the live production tool list.
 
 | Tool | Inputs and role |
 | --- | --- |
-| `find_target` | `query` or `url`; optional ISO country, limit 1–4. Read-only lookup; registered only with research configured. Candidates can include phone, source_url, timezone, hours, callable and blocked. |
+| `find_target` | `query` or `url`; optional ISO country, limit 1–4. Read-only lookup, registered only with research configured. Candidates can include phone, source_url, timezone, hours, callable and blocked. |
 | `estimate_cost` | `country` (ISO alpha-2), `est_minutes` (1–60), optional `phone`. Pass the phone for a line-specific estimate. Does not establish destination availability. |
 | `get_balance` | No arguments. Current balance, free calls/minutes remaining. |
 | `place_call` | Required phone (E.164), phone_source, task (1–2000 chars), language. Consent gate via elicitation or user_confirmed. Optional max_budget_usd (0.5–50; default 5), scheduled_at (ISO instant, at most seven days ahead), target_url, conversation_language, timezone, collect (up to eight key/description pairs), outreach_confirmed. No MCP idempotency argument. |
 | `get_call_status` | call_id, wait_for_change_sec (recommended 20), after_event_seq from prior last_event_seq. Returns progress/transcript tail or final report; optional costs and links. |
 | `list_calls` | Optional limit (1–50, default 10). Recover IDs for this account, then verify a match before following or canceling it. |
-| `cancel_call` | call_id. Idempotent cancellation request; verify termination. |
+| `cancel_call` | call_id. Idempotent cancellation request. Verify termination. |
 | `send_instruction` | call_id, instruction (1–500 chars). Mid-call, only when provider supports it. |
-| `send_dtmf` | call_id, keys (1–32 characters: digits, star, pound, or w). Mid-call, only when supported; w inserts a pause. |
+| `send_dtmf` | call_id, keys (1–32 characters: digits, star, pound, or w). Mid-call, only when supported. The letter w inserts a pause. |
 | `get_whatsapp_link` | phone, optional message (or text alias). Returns a draft URL and states that availability was not checked. Sends nothing. |
 
 `phone_source`: user_message, user_screenshot, user_link, find_target,
@@ -26,7 +26,7 @@ The connected deployment and effective_language response remain authoritative.
 Never hardcode callable countries or free-credit amounts from old submission docs.
 
 The server also registers buy_credits, get_referral_link and
-redeem_referral on commerce-enabled clients; this skill does not use them.
+redeem_referral on commerce-enabled clients. This skill does not use them.
 Pricing tools/fields depend on the client surface. Do not infer production
 deployment capabilities from these source registrations.
 
