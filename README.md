@@ -62,8 +62,8 @@ configuration checked on 2026-12-12; the
 
 ## Status and support
 
-Versions 0.1.3 and 0.1.4 simplify the wording of these files; what the plugin does and
-what the person called is told are unchanged. It also names OpenAI among the
+Versions 0.1.3 to 0.1.5 simplify the wording of these files and keep addresses in this
+README only; what the plugin does and what the person called is told are unchanged. It also names OpenAI among the
 providers that run calls. Version 0.1.2 follows the service change of
 2026-12-12: the spoken recording notice is now given on every call, to every
 destination. Version 0.1.1 first stated in the listing what the person being

@@ -57,9 +57,9 @@ will not be told, without softening it:
 If the person called refuses to talk, refuses to talk to an AI, or asks the
 agent to stop, the agent ends the call. Report that as the outcome. Do not
 propose calling the same person again to get around a refusal or a "do not
-call" request. The agent cannot turn recording off mid-call. Deletion
-requests go to support@tomi.tel. Details are in the
-[privacy policy](https://tomi.tel/privacy).
+call" request. The agent cannot turn recording off mid-call. For deletion
+requests and privacy details, point the user to the support contact and the
+privacy policy in this plugin's README.
 
 Pass `user_confirmed` as true only after this explicit approval. Respect the
 server's own elicitation too. Never manufacture a response or bypass a refusal.

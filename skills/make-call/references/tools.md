@@ -38,4 +38,4 @@ deployment capabilities from these source registrations.
 - `listen_url` lets the account holder hear the call live; the callee is not
   told about live listening separately.
 - Audio retention about 30 days; transcripts while the account is active.
-  The published [privacy policy](https://tomi.tel/privacy) overrides this snapshot.
+  The published privacy policy overrides this snapshot.
