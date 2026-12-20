@@ -9,7 +9,7 @@ Respond in the user's language. Use tools from the connected Tomi server;
 resolve their actual names and schemas from the tools available in this
 session. Read [the tool reference](references/tools.md) when preparing tool
 arguments or handling unusual outcomes. If Tomi is disconnected, direct the
-user to the plugin's Connectors tab and OAuth sign-in, then resume preparation.
+user to the plugin's Connectors tab to sign in, then resume preparation.
 
 ## Prepare
 
@@ -58,9 +58,10 @@ If the person called refuses to talk, refuses to talk to an AI, or asks the
 agent to stop, the agent ends the call. Report that as the outcome. Do not
 propose calling the same person again to get around a refusal or a "do not
 call" request; the agent cannot turn recording off mid-call. Deletion
-requests go to support@tomi.tel; details: <https://tomi.tel/privacy>
+requests go to support@tomi.tel; details are in the
+[privacy policy](https://tomi.tel/privacy).
 
-Set `user_confirmed: true` only after this explicit approval. Respect the
+Set `user_confirmed` to true only after this explicit approval. Respect the
 server's own elicitation too; never manufacture a response or bypass a refusal.
 Approval applies to one call, including one scheduled call approved now.
 Reconfirm changed recipient, task, language, time, or budget. Obtain new
@@ -80,8 +81,8 @@ Call `place_call` once with the approved arguments: `phone`, `phone_source`,
 and `scheduled_at`. Do not add unsupported fields.
 
 Retain the returned `call_id`. Share a returned `listen_url` for live listening.
-For an immediate call, call `get_call_status` with `wait_for_change_sec: 20`
-right away; continue with `after_event_seq` set to the previous
+For an immediate call, call `get_call_status` right away with
+`wait_for_change_sec` set to 20; continue with `after_event_seq` set to the previous
 `last_event_seq` when present. Relay meaningful phase changes and avoid
 repeating unchanged status. Check the returned phone/task belong to this call.
 
@@ -111,7 +112,7 @@ extra tones speculatively. Never start a replacement call as an intervention.
 
 Give the answer first, then key facts/confirmation details, task success or
 remaining uncertainty, blocker, next step, and actual cost when returned.
-Use `outcome.answer`, `summary`, `extracted`, `success`, `nextStep`, `blocker`,
+Use the outcome fields `answer`, `summary`, `extracted`, `success`, `nextStep`, `blocker`,
 and failure/voicemail fields as evidence. `completed` describes the phone
 lifecycle; it is not proof of a successful booking. Say if only voicemail
 answered, and whether a message was left when the result establishes it.
