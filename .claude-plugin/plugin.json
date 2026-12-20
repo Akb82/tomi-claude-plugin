@@ -1,6 +1,6 @@
 {
   "name": "tomi",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Make a phone call with Tomi, an AI phone agent: prepare the task, approve the exact call, follow progress, and get the outcome in your language. On every call the person called is told at the start that the caller is an AI assistant and that the call is recorded. Calls are recorded and transcribed for your report.",
   "author": {
     "name": "Tomi",
