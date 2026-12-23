@@ -31,15 +31,15 @@ succeeded.
 
 Tomi calls another person and records the conversation, so this is what that
 person hears and what happens to the recording. It describes the service
-configuration checked on 2026-12-12; the
+configuration checked on 2026-12-23; the
 [privacy policy](https://tomi.tel/privacy) is authoritative.
 
-- **AI disclosure — every call.** In its first sentence the agent says it is
-  an AI assistant (in English: "Hi, I'm Tomi, an AI assistant."), in the call
-  language. This cannot be turned off by the user or by the task text.
-- **Recording notice — every call.** Right after the AI disclosure the agent
-  says "This call is recorded." in the call language, on calls to every
-  destination.
+- **AI disclosure — every call.** At the start of the call, before asking
+  anything, the agent says it is an AI assistant, in the call language. It may
+  first greet the person and name the reason for the call. This cannot be turned
+  off by the user or by the task text.
+- **Recording notice — every call.** In the same opening the agent says that the
+  call is recorded, in the call language, on calls to every destination.
 - **Who can hear and read the call.** The Tomi account that placed the call
   gets the transcript, a link to the audio recording and, while the call is in
   progress, a link to listen live; anyone given those links can open them.
@@ -62,7 +62,10 @@ configuration checked on 2026-12-12; the
 
 ## Status and support
 
-Versions 0.1.3 to 0.1.5 simplify the wording of these files and keep addresses in this
+Version 0.1.6 rewrites the skill in plain language, drops the separate tool
+reference because the connected server describes its own tools, and says that the
+agent may name the reason for the call before the AI disclosure, as the service
+does since 2026-12-22. The approval rules are the same. Versions 0.1.3 to 0.1.5 simplify the wording of these files and keep addresses in this
 README only; what the plugin does and what the person called is told are unchanged. It also names OpenAI among the
 providers that run calls. Version 0.1.2 follows the service change of
 2026-12-12: the spoken recording notice is now given on every call, to every
